@@ -1,7 +1,6 @@
 <?php
 
 use App\Services\PriceCalculator;
-use InvalidArgumentException;
 
 describe("PriceCalculator - Percentage Discount", function () {
     it('applies percentage discount', function () {
