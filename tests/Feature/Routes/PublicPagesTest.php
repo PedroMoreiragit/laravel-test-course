@@ -24,4 +24,4 @@ it('tests that there are no console logs and errors', function () {
 
     $pages->assertNoConsoleLogs()
     ->assertNoJavaScriptErrors();
-})->only();
+});
